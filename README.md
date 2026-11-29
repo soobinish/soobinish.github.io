@@ -1,2 +1,2 @@
-# soobin.github.io
+# soobinish.github.io
 Personal research website
