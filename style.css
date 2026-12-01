@@ -36,7 +36,7 @@ article p, .bio-grid p { color: var(--secondary); margin: .22rem 0 0; }
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 1rem; top: .3rem; background: white; }
 
-/* The current page uses a filled tab, with the other page outlined. */
+/* The current page uses a filled tab, with the other tabs outlined. */
 .site-nav {
   display: flex;
   gap: .45rem;
@@ -76,3 +76,47 @@ article p, .bio-grid p { color: var(--secondary); margin: .22rem 0 0; }
   line-height: 1.35;
   letter-spacing: normal;
 }
+
+/* Keep all three primary tabs visible on narrow screens. */
+@media (max-width: 30rem) {
+  .site-nav a {
+    flex: 1 1 0;
+    min-width: 0;
+    padding-inline: .5rem;
+  }
+}
+
+.econlab-downloads {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .55rem 1.15rem;
+  margin-top: 1.2rem;
+}
+.econlab-downloads a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+}
+.econlab-download {
+  padding: .52rem .95rem;
+  border-radius: .4rem;
+  color: #fff;
+  background: #27493d;
+  text-decoration: none;
+}
+.econlab-download:hover { background: #36594e; }
+.econlab-intro .econlab-availability {
+  margin: .6rem 0 0;
+  color: var(--secondary);
+  font-size: .925rem;
+}
+.econlab-resources { margin-top: .65rem; }
+.econlab-setup ol {
+  max-width: 72ch;
+  margin: 0;
+  padding-left: 1.45rem;
+  color: var(--secondary);
+}
+.econlab-setup li + li { margin-top: .4rem; }
