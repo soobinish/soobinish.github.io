@@ -22,6 +22,13 @@ h1 { font-size: clamp(2.35rem, 5vw, 3.1rem); line-height: 1.2; letter-spacing: -
 .affiliation { color: var(--secondary); margin-top: .3rem; }
 .intro p { margin: 1.35rem 0 .85rem; max-width: 69ch; font-size: 1.06rem; }
 .intro p + p { margin-top: .9rem; }
+.interests { margin-top: 1.5rem; }
+.interests h2 { font-size: 1.3rem; letter-spacing: -.02em; line-height: 1.35; margin: 0; }
+.interests p { margin: .15rem 0 0; color: var(--link); text-wrap: balance; }
+.intro > p a { text-decoration-color: #92aa9e; }
+.intro > p a:hover { text-decoration-color: currentColor; }
+article[id] { scroll-margin-top: 1.4rem; }
+.research-list article h2 { text-wrap: pretty; }
 .links { display: flex; flex-wrap: wrap; gap: .2rem 1.35rem; }
 a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .19em; }
 a:hover { text-decoration-thickness: 2px; }
